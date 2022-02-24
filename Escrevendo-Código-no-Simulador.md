@@ -6,14 +6,14 @@ A linguagem para programar no simulador da máquina norma é bem simples. Ela te
 Uma instrução pode ser do tipo que efetua uma operação ou do tipo que realiza um teste que modificará o fluxo de execução do programa com base no resultado obtido. A estrutura base de uma instrução é:
 
 ```
-[rótulo]: [ação e parâmetros] [endereço da(s) próxima(s) instrução(ões)]
+[rótulo]: [ação e seus argumentos][endereço da(s) próxima(s) instrução(ões)]
 ```
 
-* Os rótulos são como se fossem os endereços das instruções. Rótulos válidos podem ter caracteres alfanuméricos e "_", mas devem começar com letras.
-* As ações são operações ou testes que vão manipular os valores armazenados nos registradores.
-* O endereço da próxima instrução é dado pela palavra-chave mais o rótulo da instrução para a qual se quer ir.
+* Os rótulos são como se fossem os endereços das instruções. Rótulos válidos podem ter caracteres alfanuméricos e "_", mas deve sempre iniciar com uma letra.
+* As ações são operações ou testes que vão manipular os valores dos registradores passados por parâmetro.
+* Os endereços das próximas instruções são formados pela palavra-chave `goto` mais o rótulo da instrução para a qual se quer ir.
 
-Para efetuar uma operação, seja ela built-in da norma (_inc_ ou _dec_) ou uma macro, utiliza-se a palavra reservada `do`, conforme os exemplos abaixo.
+Para efetuar uma operação, seja ela _built-in_ da norma (_inc_ ou _dec_) ou uma macro, utiliza-se a palavra reservada `do`, conforme os exemplos abaixo.
 
 ```
 1: do inc X goto 0
@@ -51,6 +51,8 @@ main {
 ### Macros
 
 O outro tipo de função que pode ser declarada se chama macro e serve como um atalho para um trecho de código. Elas são muito úteis, pois, como a linguagem é muito simples, dependendo da complexidade dos problemas que se quer resolver, o código pode acabar bem grande. As macros podem ser de dois tipos: _operation_ ou _test_.
+
+###### O simulador não suporta sobrecarga (overload) de macros, ou seja, macros que tenham mesmo nome, mas que diferem no número de parâmetros.
 
 #### Operation
 
