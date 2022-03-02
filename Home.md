@@ -11,4 +11,3 @@ Tais máquinas teóricas remetem aos primeiros modelos de computação, que eram
 A máquina Norma é uma das diversas máquinas teóricas que foram propostas durante o século XX. Ela pertence à categoria das máquinas de registradores e foi definida em 1976, por Richard Bird, no livro “_Programs and Machines: An Introduction to the Theory of Computation_”.
 
 Seu modo de funcionamento é bem simples, pois só é permitido armazenar números naturais nos registradores e manipulá-los através de três funções básicas: _inc_ (incrementa), _dec_ (decrementa) e _zero_ (testa se o número no registrador é zero). Como já foi mencionado antes, mesmo com apenas três funções, seu poder computacional é igual ao de um computador atual.
-
